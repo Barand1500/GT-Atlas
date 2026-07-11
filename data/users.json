@@ -1,0 +1,10 @@
+[
+  {
+    "id": "admin-ercan",
+    "email": "ercan@guzelteknoloji.com",
+    "password": "ercan123",
+    "name": "Ercan",
+    "role": "admin",
+    "allowedAppIds": []
+  }
+]

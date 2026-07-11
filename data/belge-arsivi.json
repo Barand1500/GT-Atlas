@@ -1,0 +1,84 @@
+{
+  "kategoriler": [
+    "Sözleşmeler",
+    "Faturalar",
+    "Teknik Doküman",
+    "İnsan Kaynakları",
+    "Yasal",
+    "Genel"
+  ],
+  "ayarlar": {
+    "maxBoyutMb": 25,
+    "izinVerilenUzantilar": [
+      ".pdf",
+      ".doc",
+      ".docx",
+      ".xls",
+      ".xlsx",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".zip"
+    ],
+    "otomatikArsivGun": 365,
+    "varsayilanKategori": "Genel",
+    "yedeklemeAktif": true,
+    "silmeOnayi": true
+  },
+  "belgeler": [
+    {
+      "id": "bel-001",
+      "ad": "Güzel Teknoloji Hizmet Sözleşmesi",
+      "kategori": "Sözleşmeler",
+      "etiketler": [
+        "sözleşme",
+        "2026"
+      ],
+      "dosyaAdi": "hizmet-sozlesmesi.pdf",
+      "dosyaYolu": "ornek/hizmet-sozlesmesi.pdf",
+      "boyut": 245760,
+      "mimeType": "application/pdf",
+      "yukleyen": "Ercan",
+      "yuklemeTarihi": "2026-01-10",
+      "arsivlendi": false,
+      "aciklama": "Standart hizmet sözleşmesi şablonu",
+      "versiyon": 1
+    },
+    {
+      "id": "bel-002",
+      "ad": "Ocak 2026 Fatura Arşivi",
+      "kategori": "Faturalar",
+      "etiketler": [
+        "fatura",
+        "muhasebe"
+      ],
+      "dosyaAdi": "ocak-2026-faturalar.zip",
+      "dosyaYolu": "ornek/ocak-2026-faturalar.zip",
+      "boyut": 1048576,
+      "mimeType": "application/zip",
+      "yukleyen": "Ercan",
+      "yuklemeTarihi": "2026-02-05",
+      "arsivlendi": true,
+      "aciklama": "Ocak ayı tüm gelen faturalar",
+      "versiyon": 1
+    },
+    {
+      "id": "bel-003",
+      "ad": "GT Atlas Teknik Mimari",
+      "kategori": "Teknik Doküman",
+      "etiketler": [
+        "mimari",
+        "panel"
+      ],
+      "dosyaAdi": "gt-atlas-mimari.docx",
+      "dosyaYolu": "ornek/gt-atlas-mimari.docx",
+      "boyut": 512000,
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "yukleyen": "Ercan",
+      "yuklemeTarihi": "2026-05-20",
+      "arsivlendi": false,
+      "aciklama": "Modüler panel mimari dokümanı",
+      "versiyon": 2
+    }
+  ]
+}

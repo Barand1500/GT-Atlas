@@ -1,0 +1,100 @@
+{
+  "kategoriler": [
+    "Donanım",
+    "Yazılım Lisansı",
+    "Ofis Malzemesi",
+    "Lojistik",
+    "Hizmet",
+    "Diğer"
+  ],
+  "tedarikciler": [
+    {
+      "id": "ted-001",
+      "firmaAdi": "TeknoDonanım Ltd.",
+      "yetkili": "Ali Vural",
+      "email": "ali@teknodananim.com",
+      "telefon": "0212 555 10 20",
+      "kategori": "Donanım",
+      "durum": "aktif",
+      "notlar": "Sunucu ve ağ ekipmanları tedarikçisi"
+    },
+    {
+      "id": "ted-002",
+      "firmaAdi": "CloudSoft A.Ş.",
+      "yetkili": "Selin Arslan",
+      "email": "selin@cloudsoft.com",
+      "telefon": "0312 444 30 40",
+      "kategori": "Yazılım Lisansı",
+      "durum": "aktif",
+      "notlar": "Microsoft ve AWS lisans partneri"
+    },
+    {
+      "id": "ted-003",
+      "firmaAdi": "Hızlı Kargo Lojistik",
+      "yetkili": "Burak Yıldız",
+      "email": "burak@hizlikargo.com",
+      "telefon": "0850 300 50 60",
+      "kategori": "Lojistik",
+      "durum": "degerlendirme",
+      "notlar": "Yeni anlaşma görüşmeleri devam ediyor"
+    }
+  ],
+  "siparisler": [
+    {
+      "id": "sip-001",
+      "tedarikciId": "ted-001",
+      "no": "SIP-2026-0045",
+      "tarih": "2026-06-10",
+      "tutar": 78000,
+      "durum": "teslim",
+      "aciklama": "2 adet sunucu + rack kabinet",
+      "teslimTarihi": "2026-06-18"
+    },
+    {
+      "id": "sip-002",
+      "tedarikciId": "ted-002",
+      "no": "SIP-2026-0051",
+      "tarih": "2026-06-15",
+      "tutar": 24500,
+      "durum": "yolda",
+      "aciklama": "Office 365 lisans yenileme",
+      "teslimTarihi": "2026-06-28"
+    },
+    {
+      "id": "sip-003",
+      "tedarikciId": "ted-003",
+      "no": "SIP-2026-0054",
+      "tarih": "2026-06-22",
+      "tutar": 3200,
+      "durum": "bekliyor",
+      "aciklama": "Aylık kargo anlaşması",
+      "teslimTarihi": "2026-07-01"
+    }
+  ],
+  "odemeler": [
+    {
+      "id": "tod-001",
+      "siparisId": "sip-001",
+      "vadeTarihi": "2026-07-10",
+      "tutar": 78000,
+      "durum": "planlandi",
+      "not": "30 gün vadeli"
+    },
+    {
+      "id": "tod-002",
+      "siparisId": "sip-002",
+      "vadeTarihi": "2026-06-30",
+      "tutar": 24500,
+      "durum": "planlandi",
+      "not": "Teslim sonrası ödeme"
+    },
+    {
+      "id": "tod-003",
+      "siparisId": "sip-003",
+      "vadeTarihi": "2026-06-20",
+      "tutar": 3200,
+      "durum": "gecikti",
+      "not": "Fatura bekleniyor"
+    }
+  ]
+}

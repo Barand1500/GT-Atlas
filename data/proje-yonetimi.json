@@ -1,0 +1,202 @@
+{
+  "projeler": [
+    {
+      "id": "prj-001",
+      "ad": "GT Atlas Kurumsal Panel",
+      "aciklama": "Şirket içi modüler yönetim paneli geliştirme projesi",
+      "durum": "planlama",
+      "oncelik": "kritik",
+      "baslangic": "2026-05-01",
+      "bitis": "2026-08-30",
+      "butce": 450000,
+      "harcanan": 2000002,
+      "yonetici": "Ercan",
+      "ekipUyeleri": [
+        "Ercan",
+        "Frontend Ekibi",
+        "Backend Ekibi"
+      ],
+      "etiketler": [
+        "yazılım",
+        "panel",
+        "iç proje"
+      ]
+    },
+    {
+      "id": "prj-002",
+      "ad": "Bostan Entegrasyonu",
+      "aciklama": "Stok yönetimi ile panel arası tek oturum ve veri senkronizasyonu",
+      "durum": "planlama",
+      "oncelik": "yuksek",
+      "baslangic": "2026-07-01",
+      "bitis": "2026-09-15",
+      "butce": 180000,
+      "harcanan": 12000,
+      "yonetici": "Ercan",
+      "ekipUyeleri": [
+        "Ercan",
+        "API Ekibi"
+      ],
+      "etiketler": [
+        "entegrasyon",
+        "stok"
+      ]
+    }
+  ],
+  "asamalar": [
+    {
+      "id": "asm-001",
+      "projeId": "prj-001",
+      "ad": "1. Analiz ve Tasarım",
+      "sira": 1,
+      "durum": "tamamlandi",
+      "baslangic": "2026-05-01",
+      "bitis": "2026-05-20",
+      "aciklama": "Modül listesi, yetki modeli ve UI tasarımı"
+    },
+    {
+      "id": "asm-002",
+      "projeId": "prj-001",
+      "ad": "2. Temel Altyapı",
+      "sira": 2,
+      "durum": "tamamlandi",
+      "baslangic": "2026-05-21",
+      "bitis": "2026-06-10",
+      "aciklama": "Login, panel grid, admin yetkileri"
+    },
+    {
+      "id": "asm-003",
+      "projeId": "prj-001",
+      "ad": "3. Modül Geliştirme",
+      "sira": 3,
+      "durum": "devam",
+      "baslangic": "2026-06-11",
+      "bitis": "2026-07-31",
+      "aciklama": "Fiş, CRM, Proje, Belge, Planlayıcı modülleri"
+    },
+    {
+      "id": "asm-004",
+      "projeId": "prj-001",
+      "ad": "4. Test ve Yayın",
+      "sira": 4,
+      "durum": "yapilacak",
+      "baslangic": "2026-08-01",
+      "bitis": "2026-08-30",
+      "aciklama": "UAT, performans testi ve canlıya alma"
+    },
+    {
+      "id": "asm-005",
+      "projeId": "prj-002",
+      "ad": "1. API Keşfi",
+      "sira": 1,
+      "durum": "devam",
+      "baslangic": "2026-07-01",
+      "bitis": "2026-07-15",
+      "aciklama": "Bostan API dokümantasyonu ve auth analizi"
+    }
+  ],
+  "gorevler": [
+    {
+      "id": "pgr-001",
+      "projeId": "prj-001",
+      "asamaId": "asm-003",
+      "baslik": "Fiş Takip modülü",
+      "aciklama": "Masraf kayıtları, onay akışı ve özet kartları",
+      "durum": "tamamlandi",
+      "oncelik": "yuksek",
+      "atanan": "Ercan",
+      "baslangic": "2026-06-11",
+      "bitis": "2026-06-20"
+    },
+    {
+      "id": "pgr-002",
+      "projeId": "prj-001",
+      "asamaId": "asm-003",
+      "baslik": "Müşteri CRM + Destek",
+      "aciklama": "Müşteri kartları ve destek talepleri tek ekranda",
+      "durum": "tamamlandi",
+      "oncelik": "yuksek",
+      "atanan": "Ercan",
+      "baslangic": "2026-06-18",
+      "bitis": "2026-06-25"
+    },
+    {
+      "id": "pgr-003",
+      "projeId": "prj-001",
+      "asamaId": "asm-003",
+      "baslik": "Proje Yönetimi modülü",
+      "aciklama": "Aşamalar, görevler, kilometre taşları",
+      "durum": "devam",
+      "oncelik": "kritik",
+      "atanan": "Ercan",
+      "baslangic": "2026-06-24",
+      "bitis": "2026-07-05"
+    },
+    {
+      "id": "pgr-004",
+      "projeId": "prj-001",
+      "asamaId": "asm-003",
+      "baslik": "Belge Arşivi",
+      "aciklama": "Dosya yükleme ve arşiv ayarları",
+      "durum": "yapilacak",
+      "oncelik": "orta",
+      "atanan": "Ercan",
+      "baslangic": "2026-06-26",
+      "bitis": "2026-07-10"
+    },
+    {
+      "id": "pgr-005",
+      "projeId": "prj-001",
+      "asamaId": "asm-004",
+      "baslik": "Kullanıcı kabul testleri",
+      "aciklama": "Tüm modüller için UAT senaryoları",
+      "durum": "yapilacak",
+      "oncelik": "yuksek",
+      "atanan": "Ercan",
+      "baslangic": "2026-08-01",
+      "bitis": "2026-08-15"
+    }
+  ],
+  "kilometreTaslari": [
+    {
+      "id": "km-001",
+      "projeId": "prj-001",
+      "ad": "Panel MVP Tamamlandı",
+      "tarih": "2026-06-10",
+      "durum": "tamamlandi",
+      "aciklama": "Login ve modül grid'i canlıya alındı"
+    },
+    {
+      "id": "km-002",
+      "projeId": "prj-001",
+      "ad": "Tüm Modüller Beta",
+      "tarih": "2026-07-31",
+      "durum": "bekliyor",
+      "aciklama": "5 ana modül test ortamında"
+    },
+    {
+      "id": "km-003",
+      "projeId": "prj-001",
+      "ad": "Canlı Yayın",
+      "tarih": "2026-08-30",
+      "durum": "bekliyor",
+      "aciklama": "Üretim ortamına geçiş"
+    }
+  ],
+  "notlar": [
+    {
+      "id": "pn-001",
+      "projeId": "prj-001",
+      "yazar": "Ercan",
+      "tarih": "2026-06-15",
+      "icerik": "Modüller JSON tabanlı veri deposu ile başlatıldı, ileride veritabanına geçilecek."
+    },
+    {
+      "id": "pn-002",
+      "projeId": "prj-001",
+      "yazar": "Ercan",
+      "tarih": "2026-06-24",
+      "icerik": "CRM ve destek talepleri tek ekranda birleştirildi."
+    }
+  ]
+}

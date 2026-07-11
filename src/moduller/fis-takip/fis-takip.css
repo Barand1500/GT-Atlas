@@ -1,0 +1,563 @@
+/* Fiş Takip — orijinal açık tema arayüzü */
+
+.fis-takip-kok {
+  --fis-kenar: #111827;
+  --fis-kenar-hover: #1f2937;
+  --fis-aktif: #2563eb;
+  --fis-arka: #f1f5f9;
+  --fis-kart: #ffffff;
+  --fis-metin: #0f172a;
+  --fis-metin-soluk: #64748b;
+  --fis-cizgi: #e2e8f0;
+  --fis-yesil: #16a34a;
+  --fis-kirmizi: #dc2626;
+  display: flex;
+  height: 100vh;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--fis-arka);
+  color: var(--fis-metin);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+.fis-takip-kok.gece {
+  --fis-kenar: #030712;
+  --fis-kenar-hover: #111827;
+  --fis-arka: #0f172a;
+  --fis-kart: #1e293b;
+  --fis-metin: #f1f5f9;
+  --fis-metin-soluk: #94a3b8;
+  --fis-cizgi: #334155;
+}
+
+.fis-kenar-cubugu {
+  width: 240px;
+  flex-shrink: 0;
+  background: var(--fis-kenar);
+  color: #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow-y: auto;
+  padding: 1.25rem 0;
+}
+
+.fis-kenar-baslik {
+  padding: 0 1.25rem 1.5rem;
+  border-bottom: 1px solid #374151;
+}
+
+.fis-kenar-baslik small {
+  display: block;
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  color: #9ca3af;
+  text-transform: uppercase;
+}
+
+.fis-kenar-baslik strong {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 1.1rem;
+  color: white;
+}
+
+.fis-menu {
+  flex: 1;
+  padding: 1rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.fis-menu a {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 1rem;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+  color: #d1d5db;
+  text-decoration: none;
+  transition: background 0.15s;
+}
+
+.fis-menu a:hover {
+  background: var(--fis-kenar-hover);
+}
+
+.fis-menu a.aktif {
+  background: var(--fis-aktif);
+  color: white;
+}
+
+.fis-kenar-alt {
+  padding: 1rem 0.75rem;
+  border-top: 1px solid #374151;
+}
+
+.fis-gece-dugme {
+  width: 100%;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #374151;
+  background: transparent;
+  color: #d1d5db;
+  font-size: 0.85rem;
+  cursor: pointer;
+  margin-bottom: 0.75rem;
+}
+
+.fis-kullanici-kart {
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  background: #1f2937;
+  margin-bottom: 0.75rem;
+}
+
+.fis-kullanici-kart p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: white;
+}
+
+.fis-kullanici-kart span {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+.fis-panel-don,
+.fis-cikis {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  font-size: 0.85rem;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+.fis-panel-don {
+  background: #374151;
+  color: #e5e7eb;
+  margin-bottom: 0.5rem;
+}
+
+.fis-cikis {
+  background: transparent;
+  color: #9ca3af;
+  border: 1px solid #374151;
+}
+
+.fis-icerik {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 1.5rem 2rem;
+}
+
+.fis-sayfa-baslik h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--fis-metin);
+}
+
+.fis-sayfa-baslik p {
+  margin: 0.35rem 0 0;
+  font-size: 0.875rem;
+  color: var(--fis-metin-soluk);
+}
+
+.fis-ust-cubuk {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.fis-dugme-grup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.fis-dugme {
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border: 1px solid var(--fis-cizgi);
+  background: var(--fis-kart);
+  color: var(--fis-metin);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.fis-dugme:hover {
+  background: var(--fis-arka);
+}
+
+.fis-dugme-mavi {
+  background: var(--fis-aktif);
+  border-color: var(--fis-aktif);
+  color: white;
+}
+
+.fis-dugme-yesil {
+  background: var(--fis-yesil);
+  border-color: var(--fis-yesil);
+  color: white;
+}
+
+.fis-dugme-kirmizi {
+  color: var(--fis-kirmizi);
+  border-color: #fecaca;
+}
+
+.fis-dugme-kirmizi:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.fis-hizli-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  background: var(--fis-kart);
+  border: 1px solid var(--fis-cizgi);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.fis-girdi {
+  display: block;
+  width: 100%;
+  height: 2.5rem;
+  padding: 0 0.75rem;
+  border: 1px solid var(--fis-cizgi);
+  border-radius: 0.5rem;
+  background: var(--fis-kart);
+  color: var(--fis-metin);
+  font-size: 0.875rem;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+select.fis-girdi {
+  width: 100%;
+}
+
+input[type="date"].fis-girdi,
+input[type="time"].fis-girdi {
+  width: 100%;
+  min-width: 0;
+}
+
+.fis-girdi:-webkit-autofill,
+.fis-girdi:-webkit-autofill:hover,
+.fis-girdi:-webkit-autofill:focus,
+.fis-girdi:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px var(--fis-kart) inset !important;
+  box-shadow: 0 0 0 1000px var(--fis-kart) inset !important;
+  -webkit-text-fill-color: var(--fis-metin) !important;
+  caret-color: var(--fis-metin);
+  transition: background-color 99999s ease-out 0s;
+}
+
+.fis-girdi:focus {
+  outline: 2px solid #93c5fd;
+  border-color: var(--fis-aktif);
+}
+
+select.fis-girdi {
+  color-scheme: light;
+  cursor: pointer;
+}
+
+select.fis-girdi option {
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+.fis-filtre-cubugu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+}
+
+.fis-toplam {
+  margin-left: auto;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.fis-tablo-kapsayici {
+  background: var(--fis-kart);
+  border: 1px solid var(--fis-cizgi);
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.fis-tablo {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.fis-tablo thead {
+  background: #f8fafc;
+}
+
+.fis-takip-kok.gece .fis-tablo thead {
+  background: #0f172a;
+}
+
+.fis-tablo th {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--fis-metin-soluk);
+  border-bottom: 1px solid var(--fis-cizgi);
+}
+
+.fis-tablo td {
+  padding: 0.65rem 1rem;
+  border-bottom: 1px solid var(--fis-cizgi);
+  color: var(--fis-metin);
+}
+
+.fis-tablo tbody tr:hover {
+  background: #f8fafc;
+}
+
+.fis-takip-kok.gece .fis-tablo tbody tr:hover {
+  background: #1e293b;
+}
+
+.fis-sil-link {
+  color: var(--fis-kirmizi);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.875rem;
+  padding: 0;
+}
+
+.fis-sil-link:hover {
+  text-decoration: underline;
+}
+
+.fis-tablo-alt-not {
+  padding: 0.75rem 1rem;
+  font-size: 0.75rem;
+  color: var(--fis-metin-soluk);
+}
+
+.fis-duzenle-hucre {
+  cursor: pointer;
+  min-height: 1.25rem;
+}
+
+.fis-duzenle-input {
+  width: 100%;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid var(--fis-aktif);
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  background: var(--fis-kart);
+  color: var(--fis-metin);
+}
+
+/* Modal */
+.fis-modal-arka {
+  position: fixed;
+  inset: 0;
+  background: rgb(0 0 0 / 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+  padding: 1rem;
+}
+
+.fis-modal {
+  background: var(--fis-kart);
+  border-radius: 1rem;
+  width: 100%;
+  max-width: 720px;
+  max-height: 90vh;
+  overflow: auto;
+  box-shadow: 0 25px 50px rgb(0 0 0 / 0.25);
+}
+
+.fis-modal-baslik {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid var(--fis-cizgi);
+}
+
+.fis-modal-baslik h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.fis-modal-baslik p {
+  margin: 0.25rem 0 0;
+  font-size: 0.8rem;
+  color: var(--fis-metin-soluk);
+}
+
+.fis-modal-kapat {
+  background: none;
+  border: none;
+  font-size: 1.25rem;
+  cursor: pointer;
+  color: var(--fis-metin-soluk);
+}
+
+.fis-sekmeler {
+  display: flex;
+  gap: 0.25rem;
+  padding: 0 1.5rem;
+  margin-top: 1rem;
+  background: #f1f5f9;
+  border-radius: 0.5rem;
+  margin-left: 1.5rem;
+  margin-right: 1.5rem;
+  padding: 0.25rem;
+}
+
+.fis-takip-kok.gece .fis-sekmeler {
+  background: #0f172a;
+}
+
+.fis-sekme {
+  flex: 1;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 0.375rem;
+  background: transparent;
+  font-size: 0.85rem;
+  cursor: pointer;
+  color: var(--fis-metin-soluk);
+}
+
+.fis-sekme.aktif {
+  background: var(--fis-kart);
+  color: var(--fis-metin);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.08);
+}
+
+.fis-modal-govde {
+  padding: 1.5rem;
+}
+
+.fis-yapistir-alan {
+  width: 100%;
+  min-height: 120px;
+  padding: 0.75rem;
+  border: 1px solid var(--fis-cizgi);
+  border-radius: 0.5rem;
+  font-family: monospace;
+  font-size: 0.85rem;
+  resize: vertical;
+  background: var(--fis-kart);
+  color: var(--fis-metin);
+}
+
+.fis-ornek-kutu {
+  border: 1px dashed var(--fis-cizgi);
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  font-size: 0.8rem;
+  color: var(--fis-metin-soluk);
+  margin-bottom: 1rem;
+}
+
+.fis-gorsel-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.fis-gorsel-kart {
+  border: 2px dashed var(--fis-cizgi);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  text-align: center;
+  cursor: pointer;
+}
+
+.fis-gorsel-kart.dolu {
+  border-style: solid;
+}
+
+.fis-gorsel-kart h3 {
+  margin: 0.75rem 0 0.25rem;
+  font-size: 0.95rem;
+}
+
+.fis-gorsel-kart p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--fis-metin-soluk);
+}
+
+.fis-rapor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.fis-rapor-kart {
+  background: var(--fis-kart);
+  border: 1px solid var(--fis-cizgi);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+}
+
+.fis-rapor-kart h3 {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--fis-metin-soluk);
+}
+
+.fis-rapor-kart p {
+  margin: 0.5rem 0 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .fis-takip-kok {
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+    flex-direction: column;
+  }
+  .fis-kenar-cubugu {
+    width: 100%;
+    height: auto;
+  }
+  .fis-gorsel-grid {
+    grid-template-columns: 1fr;
+  }
+}

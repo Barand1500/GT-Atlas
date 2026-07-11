@@ -1,0 +1,157 @@
+{
+  "departmanlar": [
+    "Yazılım",
+    "Satış",
+    "Destek",
+    "İnsan Kaynakları",
+    "Muhasebe",
+    "Operasyon"
+  ],
+  "personeller": [
+    {
+      "id": "per-1783689545344-mwtqlv",
+      "adSoyad": "Yunus Durgun",
+      "departman": "Yazılım",
+      "pozisyon": "senior",
+      "email": "durgunyunus4@gmail.com",
+      "telefon": "5412584472",
+      "iseGiris": "2026-07-23",
+      "durum": "aktif",
+      "maas": 28000
+    },
+    {
+      "id": "per-001",
+      "adSoyad": "Ayşe Yılmaz",
+      "departman": "Yazılım",
+      "pozisyon": "Kıdemli Geliştirici",
+      "email": "ayse@guzelteknoloji.com",
+      "telefon": "0532 100 20 30",
+      "iseGiris": "2022-03-15",
+      "durum": "aktif",
+      "maas": 85000
+    },
+    {
+      "id": "per-002",
+      "adSoyad": "Mehmet Kara",
+      "departman": "Satış",
+      "pozisyon": "Satış Temsilcisi",
+      "email": "mehmet@guzelteknoloji.com",
+      "telefon": "0542 200 30 40",
+      "iseGiris": "2023-07-01",
+      "durum": "aktif",
+      "maas": 62000
+    },
+    {
+      "id": "per-003",
+      "adSoyad": "Zeynep Akın",
+      "departman": "Destek",
+      "pozisyon": "Destek Uzmanı",
+      "email": "zeynep@guzelteknoloji.com",
+      "telefon": "0555 300 40 50",
+      "iseGiris": "2024-01-10",
+      "durum": "izinli",
+      "maas": 48000
+    },
+    {
+      "id": "per-004",
+      "adSoyad": "Can Demir",
+      "departman": "Muhasebe",
+      "pozisyon": "Muhasebe Uzmanı",
+      "email": "can@guzelteknoloji.com",
+      "telefon": "0533 400 50 60",
+      "iseGiris": "2021-11-20",
+      "durum": "aktif",
+      "maas": 55000
+    }
+  ],
+  "izinTalepleri": [
+    {
+      "id": "izn-1783690355836-ppajqo",
+      "personelId": "per-1783689545344-mwtqlv",
+      "tur": "hastalik",
+      "baslangic": "2026-07-10",
+      "bitis": "2026-07-26",
+      "gunSayisi": 16,
+      "durum": "onaylandi",
+      "aciklama": "ıuhfıwencıawbu"
+    },
+    {
+      "id": "izn-1783689581424-bs1kmt",
+      "personelId": "per-1783689545344-mwtqlv",
+      "tur": "hastalik",
+      "baslangic": "2026-07-24",
+      "bitis": "2026-07-31",
+      "gunSayisi": 4,
+      "durum": "onaylandi",
+      "aciklama": "hasta"
+    },
+    {
+      "id": "izn-001",
+      "personelId": "per-003",
+      "tur": "yillik",
+      "baslangic": "2026-06-20",
+      "bitis": "2026-06-27",
+      "gunSayisi": 5,
+      "durum": "onaylandi",
+      "aciklama": "Yaz tatili planı"
+    },
+    {
+      "id": "izn-002",
+      "personelId": "per-002",
+      "tur": "mazeret",
+      "baslangic": "2026-06-30",
+      "bitis": "2026-06-30",
+      "gunSayisi": 1,
+      "durum": "bekliyor",
+      "aciklama": "Resmi işlem"
+    },
+    {
+      "id": "izn-003",
+      "personelId": "per-001",
+      "tur": "hastalik",
+      "baslangic": "2026-06-15",
+      "bitis": "2026-06-16",
+      "gunSayisi": 2,
+      "durum": "onaylandi",
+      "aciklama": "Sağlık raporu mevcut"
+    }
+  ],
+  "bordrolar": [
+    {
+      "id": "bor-001",
+      "personelId": "per-001",
+      "donem": "2026-05",
+      "brutMaas": 85000,
+      "kesinti": 12750,
+      "netMaas": 72250,
+      "odemeTarihi": "2026-06-05"
+    },
+    {
+      "id": "bor-002",
+      "personelId": "per-002",
+      "donem": "2026-05",
+      "brutMaas": 62000,
+      "kesinti": 9300,
+      "netMaas": 52700,
+      "odemeTarihi": "2026-06-05"
+    },
+    {
+      "id": "bor-003",
+      "personelId": "per-003",
+      "donem": "2026-05",
+      "brutMaas": 48000,
+      "kesinti": 7200,
+      "netMaas": 40800,
+      "odemeTarihi": "2026-06-05"
+    },
+    {
+      "id": "bor-004",
+      "personelId": "per-004",
+      "donem": "2026-05",
+      "brutMaas": 55000,
+      "kesinti": 8250,
+      "netMaas": 46750,
+      "odemeTarihi": "2026-06-05"
+    }
+  ]
+}

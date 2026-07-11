@@ -1,0 +1,98 @@
+{
+  "faturalar": [
+    {
+      "id": "fat-001",
+      "no": "GT-2026-0142",
+      "musteri": "Anadolu Lojistik A.Ş.",
+      "tarih": "2026-05-28",
+      "vadeTarihi": "2026-06-28",
+      "tutar": 48500,
+      "kdvOrani": 20,
+      "durum": "gonderildi",
+      "aciklama": "Yıllık bakım ve destek hizmeti"
+    },
+    {
+      "id": "fat-002",
+      "no": "GT-2026-0156",
+      "musteri": "Beta Perakende Ltd.",
+      "tarih": "2026-06-10",
+      "vadeTarihi": "2026-07-10",
+      "tutar": 12800,
+      "kdvOrani": 20,
+      "durum": "odendi",
+      "aciklama": "Stok modülü kurulum"
+    },
+    {
+      "id": "fat-003",
+      "no": "GT-2026-0161",
+      "musteri": "Cihan Medikal",
+      "tarih": "2026-06-02",
+      "vadeTarihi": "2026-06-15",
+      "tutar": 34200,
+      "kdvOrani": 20,
+      "durum": "gecikti",
+      "aciklama": "CRM lisans yenileme"
+    }
+  ],
+  "teklifler": [
+    {
+      "id": "tek-001",
+      "no": "TKL-2026-0089",
+      "musteri": "Delta Enerji San.",
+      "tarih": "2026-06-18",
+      "gecerlilikTarihi": "2026-07-18",
+      "tutar": 95000,
+      "durum": "reddedildi",
+      "aciklama": "ERP entegrasyon projesi"
+    },
+    {
+      "id": "tek-002",
+      "no": "TKL-2026-0091",
+      "musteri": "Ege Otomotiv",
+      "tarih": "2026-06-22",
+      "gecerlilikTarihi": "2026-07-22",
+      "tutar": 56000,
+      "durum": "onaylandi",
+      "aciklama": "Mobil uygulama geliştirme"
+    },
+    {
+      "id": "tek-003",
+      "no": "TKL-2026-0094",
+      "musteri": "Fırat Gıda",
+      "tarih": "2026-06-25",
+      "gecerlilikTarihi": "2026-07-25",
+      "tutar": 22000,
+      "durum": "taslak",
+      "aciklama": "Web sitesi yenileme"
+    }
+  ],
+  "odemeler": [
+    {
+      "id": "ode-001",
+      "faturaId": "fat-002",
+      "tarih": "2026-06-20",
+      "tutar": 12800,
+      "yontem": "Havale",
+      "durum": "tamamlandi",
+      "not": "Tam ödeme alındı"
+    },
+    {
+      "id": "ode-002",
+      "faturaId": "fat-001",
+      "tarih": "2026-06-24",
+      "tutar": 20000,
+      "yontem": "EFT",
+      "durum": "kismi",
+      "not": "Kısmi ödeme — bakiye bekleniyor"
+    },
+    {
+      "id": "ode-003",
+      "faturaId": "fat-003",
+      "tarih": "2026-06-26",
+      "tutar": 0,
+      "yontem": "—",
+      "durum": "bekliyor",
+      "not": "Vadesi geçti, hatırlatma gönderildi"
+    }
+  ]
+}

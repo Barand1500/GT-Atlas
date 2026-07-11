@@ -1,0 +1,99 @@
+{
+  "toplantilar": [
+    {
+      "id": "top-001",
+      "baslik": "Haftalık Ekip Toplantısı",
+      "tarih": "2026-06-30",
+      "baslangicSaati": "10:00",
+      "bitisSaati": "11:00",
+      "konum": "Toplantı Odası A",
+      "katilimcilar": [
+        "Ercan",
+        "Satış Ekibi",
+        "Teknik Ekip"
+      ],
+      "aciklama": "Haftalık durum değerlendirmesi ve öncelikler",
+      "hatirlatma": true
+    },
+    {
+      "id": "top-002",
+      "baslik": "Anadolu Lojistik Teklif Görüşmesi",
+      "tarih": "2026-07-02",
+      "baslangicSaati": "14:30",
+      "bitisSaati": "15:30",
+      "konum": "Online - Teams",
+      "katilimcilar": [
+        "Ercan",
+        "Mehmet Kaya"
+      ],
+      "aciklama": "Bakım sözleşmesi yenileme teklifi sunumu",
+      "hatirlatma": true
+    },
+    {
+      "id": "top-003",
+      "baslik": "GT Atlas Sprint Planlama",
+      "tarih": "2026-07-07",
+      "baslangicSaati": "09:00",
+      "bitisSaati": "10:30",
+      "konum": "Toplantı Odası B",
+      "katilimcilar": [
+        "Ercan",
+        "Frontend Ekibi"
+      ],
+      "aciklama": "Sonraki sprint hedefleri ve modül öncelikleri",
+      "hatirlatma": false
+    }
+  ],
+  "gorevler": [
+    {
+      "id": "plg-001",
+      "baslik": "Fiş Takip modülü test senaryoları",
+      "aciklama": "Onay akışı ve filtreleme testleri",
+      "tarih": "2026-06-27",
+      "oncelik": "yuksek",
+      "durum": "tamamlandi",
+      "atanan": "Ercan",
+      "iliskiliToplantiId": null
+    },
+    {
+      "id": "plg-002",
+      "baslik": "CRM demo hazırlığı",
+      "aciklama": "Beta Perakende için demo verisi hazırla",
+      "tarih": "2026-07-01",
+      "oncelik": "orta",
+      "durum": "devam",
+      "atanan": "Ercan",
+      "iliskiliToplantiId": "top-002"
+    },
+    {
+      "id": "plg-003",
+      "baslik": "Belge arşivi yedekleme kontrolü",
+      "aciklama": "Aylık yedekleme ayarlarını doğrula",
+      "tarih": "2026-06-28",
+      "oncelik": "dusuk",
+      "durum": "tamamlandi",
+      "atanan": "Ercan",
+      "iliskiliToplantiId": null
+    },
+    {
+      "id": "plg-004",
+      "baslik": "Sprint backlog güncelle",
+      "aciklama": "Proje yönetimi modülü görevlerini senkronize et",
+      "tarih": "2026-07-06",
+      "oncelik": "yuksek",
+      "durum": "yapilacak",
+      "atanan": "Ercan",
+      "iliskiliToplantiId": "top-003"
+    },
+    {
+      "id": "plg-1783688121594-q586cp",
+      "baslik": "İş bitimi",
+      "aciklama": "bu işler bitmeli",
+      "tarih": "2026-07-19",
+      "oncelik": "orta",
+      "durum": "yapilacak",
+      "atanan": "Yunus durgun",
+      "iliskiliToplantiId": null
+    }
+  ]
+}

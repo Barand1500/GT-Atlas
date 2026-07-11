@@ -1,8 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #070b14;
+  --foreground: #f1f5f9;
+  --form-arka-dolu: #0f172a;
 }
 
 @theme inline {
@@ -12,15 +13,385 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+html,
+body,
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+*::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+@keyframes yan-sayfa-giris {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.yan-kaydir-sayfa {
+  animation: yan-sayfa-giris 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+@keyframes rehber-halka-don {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.rehber-tetikleyici-wrap {
+  position: relative;
+  display: inline-flex;
+}
+
+.rehber-tetikleyici {
+  position: relative;
+  display: inline-flex;
+  height: 2.25rem;
+  width: 2.25rem;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+}
+
+.rehber-halka {
+  position: absolute;
+  inset: -3px;
+  border-radius: 9999px;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    rgb(249 115 22 / 0.15) 60deg,
+    rgb(249 115 22 / 0.9) 120deg,
+    rgb(251 146 60 / 0.4) 180deg,
+    transparent 240deg
+  );
+  animation: rehber-halka-don 8s linear infinite;
+  pointer-events: none;
+}
+
+.rehber-ikon-ic {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  height: 1.75rem;
+  width: 1.75rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: rgb(15 23 42);
+  border: 1px solid rgb(249 115 22 / 0.35);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: rgb(251 146 60);
+  transition: background 0.15s, color 0.15s;
+}
+
+.rehber-tetikleyici:hover .rehber-ikon-ic {
+  background: rgb(249 115 22 / 0.15);
+  color: rgb(253 186 116);
+}
+
+.rehber-modal-arka {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgb(0 0 0 / 0.55);
+  padding: 1rem;
+  backdrop-filter: blur(4px);
+}
+
+.rehber-modal {
+  width: 100%;
+  max-width: 32rem;
+  border-radius: 1rem;
+  border: 1px solid rgb(249 115 22 / 0.25);
+  background: linear-gradient(180deg, rgb(20 28 45) 0%, rgb(11 18 32) 100%);
+  box-shadow:
+    0 0 0 1px rgb(249 115 22 / 0.1),
+    0 0 40px rgb(249 115 22 / 0.12),
+    0 25px 50px rgb(0 0 0 / 0.5);
+  overflow: hidden;
+}
+
+.rehber-modal-ust {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid rgb(255 255 255 / 0.08);
+}
+
+.rehber-modal-ikon-kutu {
+  display: flex;
+  height: 2.5rem;
+  width: 2.5rem;
+  shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.5rem;
+  background: rgb(249 115 22);
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: white;
+}
+
+.rehber-modal-kapat {
+  shrink: 0;
+  border-radius: 9999px;
+  border: 1px solid rgb(255 255 255 / 0.12);
+  background: rgb(255 255 255 / 0.05);
+  padding: 0.375rem 0.75rem;
+  font-size: 0.75rem;
+  color: rgb(148 163 184);
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.rehber-modal-kapat:hover {
+  background: rgb(255 255 255 / 0.1);
+  color: white;
+}
+
+.rehber-modal-govde {
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.rehber-kart {
+  border-left: 3px solid rgb(249 115 22);
+  padding-left: 1rem;
+}
+
+.rehber-kart-baslik {
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: rgb(251 146 60);
+}
+
+.rehber-ipucu {
+  display: flex;
+  gap: 0.75rem;
+  border-radius: 0.75rem;
+  border: 1px solid rgb(249 115 22 / 0.2);
+  background: rgb(249 115 22 / 0.06);
+  padding: 0.875rem 1rem;
+}
+
+.rehber-modal-alt {
+  display: flex;
+  justify-content: flex-end;
+  padding: 1rem 1.5rem 1.25rem;
+  border-top: 1px solid rgb(255 255 255 / 0.06);
+}
+
+.rehber-anladim-buton {
+  border-radius: 0.75rem;
+  background: rgb(249 115 22);
+  padding: 0.625rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.rehber-anladim-buton:hover {
+  background: rgb(234 88 12);
+}
+
+.fis-rehber-sabit {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 20;
+}
+
+.form-alan {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  height: 2.75rem;
+  border-radius: 0.75rem;
+  border: 1px solid rgb(255 255 255 / 0.1);
+  background: rgb(255 255 255 / 0.05);
+  padding: 0 1rem;
+  font-size: 0.875rem;
+  color: white;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.form-alan.text-xs {
+  width: auto;
+  min-width: 7rem;
+  display: inline-block;
+}
+
+select.form-alan,
+select.fis-girdi {
+  color-scheme: dark;
+  cursor: pointer;
+  appearance: auto;
+  width: 100%;
+}
+
+input[type="date"].form-alan,
+input[type="time"].form-alan,
+input[type="datetime-local"].form-alan {
+  width: 100%;
+  min-width: 0;
+}
+
+.form-alan:-webkit-autofill,
+.form-alan:-webkit-autofill:hover,
+.form-alan:-webkit-autofill:focus,
+.form-alan:-webkit-autofill:active,
+.form-alan-text:-webkit-autofill,
+.form-alan-text:-webkit-autofill:hover,
+.form-alan-text:-webkit-autofill:focus,
+.form-alan-text:-webkit-autofill:active,
+.koyu-girdi:-webkit-autofill,
+.koyu-girdi:-webkit-autofill:hover,
+.koyu-girdi:-webkit-autofill:focus,
+.koyu-girdi:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px var(--form-arka-dolu) inset !important;
+  box-shadow: 0 0 0 1000px var(--form-arka-dolu) inset !important;
+  -webkit-text-fill-color: #f8fafc !important;
+  caret-color: #f8fafc;
+  border-color: rgb(255 255 255 / 0.1);
+  transition: background-color 99999s ease-out 0s;
+}
+
+select.form-alan option,
+select.fis-girdi option {
+  background-color: #0f172a;
+  color: #f8fafc;
+}
+
+.form-alan:focus {
+  border-color: rgb(56 189 248 / 0.5);
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+.form-alan-text {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 5rem;
+  border-radius: 0.75rem;
+  border: 1px solid rgb(255 255 255 / 0.1);
+  background: rgb(255 255 255 / 0.05);
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  color: white;
+  outline: none;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.sekme-aktif {
+  border-color: rgb(56 189 248 / 0.5);
+  background: rgb(56 189 248 / 0.1);
+  color: white;
+}
+
+.sekme-pasif {
+  border-color: rgb(255 255 255 / 0.08);
+  background: rgb(255 255 255 / 0.03);
+  color: rgb(148 163 184);
+}
+
+.btn-birincil {
+  height: 2.5rem;
+  border-radius: 0.75rem;
+  background: rgb(56 189 248);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: white;
+  transition: opacity 0.15s;
+}
+
+.btn-birincil:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.btn-birincil:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+textarea.form-alan {
+  height: auto;
+  min-height: 4rem;
+  padding: 0.75rem 1rem;
+  resize: vertical;
+}
+
+.modul-yan-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.modul-yan-form > .form-alan,
+.modul-yan-form > select.form-alan,
+.modul-yan-form > textarea.form-alan,
+.modul-yan-form > .form-alan-text {
+  width: 100%;
+}
+
+.sekme-aktif,
+.sekme-pasif {
+  border-radius: 0.75rem;
+  border-width: 1px;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+* {
+  box-sizing: border-box;
 }

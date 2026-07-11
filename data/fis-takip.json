@@ -1,0 +1,209 @@
+{
+  "kategoriler": [
+    {
+      "id": 1,
+      "ad": "Öğle Yemeği"
+    },
+    {
+      "id": 3,
+      "ad": "Market Alışverişi"
+    },
+    {
+      "id": 4,
+      "ad": "Ofis Malzemesi"
+    },
+    {
+      "id": 6,
+      "ad": "Diğer"
+    },
+    {
+      "id": 7,
+      "ad": "Temizlik"
+    },
+    {
+      "id": 8,
+      "ad": "Toplu Yemek"
+    }
+  ],
+  "kullanicilar": [
+    {
+      "id": 1,
+      "adSoyad": "Ercan",
+      "email": "ercan@guzelteknoloji.com",
+      "sifre": "ercan123",
+      "rol": "yonetici"
+    },
+    {
+      "id": 2,
+      "adSoyad": "Baran Ürüncan",
+      "email": "baranuruncan@guzelteknoloji.com",
+      "sifre": "baran123",
+      "rol": "calisan"
+    }
+  ],
+  "sonrakiHarcamaId": 27,
+  "sonrakiKategoriId": 9,
+  "sonrakiKullaniciId": 3,
+  "harcamalar": [
+    {
+      "id": 2,
+      "tarih": "2026-06-25",
+      "tutar": 503.5,
+      "aciklama": "Marketten yemek alışverişi",
+      "kategoriId": 3,
+      "ekleyenId": 1
+    },
+    {
+      "id": 1,
+      "tarih": "2026-06-25",
+      "tutar": 176.5,
+      "aciklama": "Şirket için temizlik alışverişi",
+      "kategoriId": 3,
+      "ekleyenId": 1
+    },
+    {
+      "id": 19,
+      "tarih": "2026-06-24",
+      "tutar": 570,
+      "aciklama": "Döner X Large",
+      "kategoriId": 1,
+      "ekleyenId": 2
+    },
+    {
+      "id": 26,
+      "tarih": "2026-06-23",
+      "tutar": 390,
+      "aciklama": "Döner X Large",
+      "kategoriId": 1,
+      "ekleyenId": 2
+    },
+    {
+      "id": 18,
+      "tarih": "2026-06-22",
+      "tutar": 245,
+      "aciklama": "Su alındı",
+      "kategoriId": 3,
+      "ekleyenId": 2
+    },
+    {
+      "id": 17,
+      "tarih": "2026-06-21",
+      "tutar": 890,
+      "aciklama": "Kasap Hüseyin",
+      "kategoriId": 3,
+      "ekleyenId": 1
+    },
+    {
+      "id": 16,
+      "tarih": "2026-06-20",
+      "tutar": 420,
+      "aciklama": "Ekip öğle yemeği",
+      "kategoriId": 8,
+      "ekleyenId": 1
+    },
+    {
+      "id": 15,
+      "tarih": "2026-06-19",
+      "tutar": 315,
+      "aciklama": "Döner menü",
+      "kategoriId": 1,
+      "ekleyenId": 2
+    },
+    {
+      "id": 14,
+      "tarih": "2026-06-18",
+      "tutar": 1280,
+      "aciklama": "Ofis temizlik malzemesi",
+      "kategoriId": 7,
+      "ekleyenId": 1
+    },
+    {
+      "id": 13,
+      "tarih": "2026-06-17",
+      "tutar": 465,
+      "aciklama": "Market alışverişi",
+      "kategoriId": 3,
+      "ekleyenId": 2
+    },
+    {
+      "id": 12,
+      "tarih": "2026-06-16",
+      "tutar": 350,
+      "aciklama": "Öğle yemeği",
+      "kategoriId": 1,
+      "ekleyenId": 2
+    },
+    {
+      "id": 11,
+      "tarih": "2026-06-15",
+      "tutar": 2100,
+      "aciklama": "Toplu yemek siparişi",
+      "kategoriId": 8,
+      "ekleyenId": 1
+    },
+    {
+      "id": 10,
+      "tarih": "2026-06-14",
+      "tutar": 275,
+      "aciklama": "Kahvaltılık alışveriş",
+      "kategoriId": 3,
+      "ekleyenId": 2
+    },
+    {
+      "id": 9,
+      "tarih": "2026-06-13",
+      "tutar": 520,
+      "aciklama": "Döner X Large",
+      "kategoriId": 1,
+      "ekleyenId": 2
+    },
+    {
+      "id": 8,
+      "tarih": "2026-06-12",
+      "tutar": 180,
+      "aciklama": "Çay-kahve",
+      "kategoriId": 6,
+      "ekleyenId": 1
+    },
+    {
+      "id": 7,
+      "tarih": "2026-06-11",
+      "tutar": 640,
+      "aciklama": "Market alışverişi",
+      "kategoriId": 3,
+      "ekleyenId": 2
+    },
+    {
+      "id": 6,
+      "tarih": "2026-06-10",
+      "tutar": 410,
+      "aciklama": "Öğle yemeği",
+      "kategoriId": 1,
+      "ekleyenId": 2
+    },
+    {
+      "id": 5,
+      "tarih": "2026-06-09",
+      "tutar": 15200,
+      "aciklama": "Aylık toplu yemek",
+      "kategoriId": 8,
+      "ekleyenId": 1
+    },
+    {
+      "id": 4,
+      "tarih": "2026-06-08",
+      "tutar": 330,
+      "aciklama": "Temizlik ürünleri",
+      "kategoriId": 7,
+      "ekleyenId": 1
+    },
+    {
+      "id": 3,
+      "tarih": "2026-06-07",
+      "tutar": 485,
+      "aciklama": "Market alışverişi",
+      "kategoriId": 3,
+      "ekleyenId": 2
+    }
+  ]
+}

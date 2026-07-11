@@ -1,0 +1,162 @@
+{
+  "sektorler": [
+    "Yazılım",
+    "Üretim",
+    "Perakende",
+    "Lojistik",
+    "Sağlık",
+    "Eğitim",
+    "Diğer"
+  ],
+  "musteriler": [
+    {
+      "id": "mus-001",
+      "firmaAdi": "Anadolu Lojistik A.Ş.",
+      "yetkili": "Mehmet Kaya",
+      "email": "mehmet@anadolulojistik.com",
+      "telefon": "0532 111 22 33",
+      "sektor": "Lojistik",
+      "durum": "aktif",
+      "adres": "İstanbul, Türkiye",
+      "notlar": "Yıllık bakım sözleşmesi yenileme görüşmesi planlandı.",
+      "olusturmaTarihi": "2025-11-10"
+    },
+    {
+      "id": "mus-002",
+      "firmaAdi": "Beta Perakende Ltd.",
+      "yetkili": "Ayşe Demir",
+      "email": "ayse@betaperakende.com",
+      "telefon": "0542 333 44 55",
+      "sektor": "Perakende",
+      "durum": "potansiyel",
+      "adres": "Ankara, Türkiye",
+      "notlar": "Stok yönetimi demosu istendi.",
+      "olusturmaTarihi": "2026-01-15"
+    },
+    {
+      "id": "mus-003",
+      "firmaAdi": "Cihan Medikal",
+      "yetkili": "Dr. Can Öztürk",
+      "email": "can@cihanmedikal.com",
+      "telefon": "0555 666 77 88",
+      "sektor": "Sağlık",
+      "durum": "aktif",
+      "adres": "İzmir, Türkiye",
+      "notlar": "CRM ve destek modülü entegrasyonu talep ediyor.",
+      "olusturmaTarihi": "2026-03-02"
+    },
+    {
+      "id": "mus-004",
+      "firmaAdi": "Delta Eğitim Kurumları",
+      "yetkili": "Zeynep Arslan",
+      "email": "zeynep@deltaegitim.com",
+      "telefon": "0506 999 00 11",
+      "sektor": "Eğitim",
+      "durum": "pasif",
+      "adres": "Bursa, Türkiye",
+      "notlar": "Bütçe nedeniyle proje ertelendi.",
+      "olusturmaTarihi": "2025-08-20"
+    }
+  ],
+  "gorusmeler": [
+    {
+      "id": "gor-001",
+      "musteriId": "mus-001",
+      "tarih": "2026-06-01",
+      "konu": "Yıllık bakım görüşmesi",
+      "not": "Mevcut sistemden memnunlar, fiyat güncellemesi konuşuldu.",
+      "sonrakiAdim": "15 Haziran teklif gönderilecek",
+      "gorusmeyiYapan": "Ercan"
+    },
+    {
+      "id": "gor-002",
+      "musteriId": "mus-002",
+      "tarih": "2026-06-12",
+      "konu": "Bostan stok demo",
+      "not": "Canlı demo yapıldı, entegrasyon soruları alındı.",
+      "sonrakiAdim": "Teknik doküman paylaşılacak",
+      "gorusmeyiYapan": "Ercan"
+    }
+  ],
+  "firsatlar": [
+    {
+      "id": "fir-001",
+      "musteriId": "mus-001",
+      "baslik": "Bakım sözleşmesi yenileme",
+      "deger": 185000,
+      "asama": "muzakere",
+      "kapanisTarihi": "2026-07-15",
+      "aciklama": "3 yıllık bakım ve destek paketi"
+    },
+    {
+      "id": "fir-002",
+      "musteriId": "mus-002",
+      "baslik": "Stok + CRM paketi",
+      "deger": 320000,
+      "asama": "teklif",
+      "kapanisTarihi": "2026-08-01",
+      "aciklama": "50 kullanıcılı kurumsal paket"
+    },
+    {
+      "id": "fir-003",
+      "musteriId": "mus-003",
+      "baslik": "CRM modülü genişletme",
+      "deger": 95000,
+      "asama": "ilk_temas",
+      "kapanisTarihi": "2026-07-30",
+      "aciklama": "Destek talepleri entegrasyonu"
+    }
+  ],
+  "destekTalepleri": [
+    {
+      "id": "des-001",
+      "musteriId": "mus-001",
+      "baslik": "Rapor export hatası",
+      "aciklama": "Excel export sırasında tarih formatı bozuluyor.",
+      "oncelik": "yuksek",
+      "durum": "devam",
+      "atanan": "Ercan",
+      "olusturmaTarihi": "2026-06-20",
+      "guncellemeTarihi": "2026-06-22",
+      "yanitlar": [
+        {
+          "id": "yan-001",
+          "yazar": "Ercan",
+          "tarih": "2026-06-21",
+          "mesaj": "Hata tespit edildi, düzeltme geliştirme aşamasında."
+        }
+      ]
+    },
+    {
+      "id": "des-002",
+      "musteriId": "mus-003",
+      "baslik": "Yeni kullanıcı ekleme",
+      "aciklama": "3 yeni kullanıcı için panel erişimi talep edildi.",
+      "oncelik": "orta",
+      "durum": "yeni",
+      "atanan": "Ercan",
+      "olusturmaTarihi": "2026-06-24",
+      "guncellemeTarihi": "2026-06-24",
+      "yanitlar": []
+    },
+    {
+      "id": "des-003",
+      "musteriId": "mus-001",
+      "baslik": "Şifre sıfırlama talebi",
+      "aciklama": "Satış ekibi için toplu şifre sıfırlama istendi.",
+      "oncelik": "dusuk",
+      "durum": "cozuldu",
+      "atanan": "Ercan",
+      "olusturmaTarihi": "2026-06-10",
+      "guncellemeTarihi": "2026-06-11",
+      "yanitlar": [
+        {
+          "id": "yan-002",
+          "yazar": "Ercan",
+          "tarih": "2026-06-11",
+          "mesaj": "Tüm kullanıcılar için şifre sıfırlandı ve bilgilendirme yapıldı."
+        }
+      ]
+    }
+  ]
+}
