@@ -18,7 +18,7 @@ export function FisRehberSarmalayici() {
 
   return (
     <div className="fis-rehber-sabit">
-      <ModulRehberi rehberAnahtar={anahtar} />
+      <ModulRehberi key={anahtar} rehberAnahtar={anahtar} />
     </div>
   );
 }

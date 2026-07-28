@@ -73,11 +73,11 @@ export function ModulRehberi({ rehberAnahtar, className }: ModulRehberiProps) {
             onClick={(e) => e.stopPropagation()}
           >
             <div className="rehber-modal-ust">
-              <div className="flex items-start gap-4">
+              <div className="rehber-modal-baslik-satir">
                 <div className="rehber-modal-ikon-kutu">?</div>
                 <div>
-                  <h2 className="text-xl font-semibold text-white">Modül Rehberi</h2>
-                  <p className="mt-1 text-sm text-orange-400">{icerik.altBaslik}</p>
+                  <h2 className="rehber-modal-baslik">{icerik.baslik}</h2>
+                  <p className="rehber-modal-alt-baslik">{icerik.altBaslik}</p>
                 </div>
               </div>
               <button
@@ -92,28 +92,26 @@ export function ModulRehberi({ rehberAnahtar, className }: ModulRehberiProps) {
 
             <div className="rehber-modal-govde">
               <section className="rehber-kart">
-                <h3 className="rehber-kart-baslik">Modül</h3>
-                <p className="text-sm leading-relaxed text-slate-300">{icerik.aciklama}</p>
+                <h3 className="rehber-kart-baslik">Bu sayfada</h3>
+                <ul className="rehber-liste">
+                  {icerik.aciklama.map((satir) => (
+                    <li key={satir}>{satir}</li>
+                  ))}
+                </ul>
               </section>
 
               <section className="rehber-kart">
                 <h3 className="rehber-kart-baslik">Kısayollar</h3>
-                <ul className="space-y-2 text-sm text-slate-300">
+                <ul className="rehber-liste rehber-liste-kisayol">
                   {icerik.kisayollar.map((satir) => (
-                    <li key={satir} className="flex gap-2">
-                      <span className="text-orange-400">⌨</span>
-                      <span>{satir}</span>
-                    </li>
+                    <li key={satir}>{satir}</li>
                   ))}
                 </ul>
               </section>
 
               <div className="rehber-ipucu">
-                <span className="text-lg">💡</span>
-                <p className="text-sm text-slate-300">
-                  <span className="font-medium text-orange-300">İpucu: </span>
-                  {icerik.ipucu}
-                </p>
+                <span className="rehber-ipucu-etiket">İpucu</span>
+                <p>{icerik.ipucu}</p>
               </div>
             </div>
 

@@ -259,6 +259,28 @@ input[type="date"].fis-girdi,
 input[type="time"].fis-girdi {
   width: 100%;
   min-width: 0;
+  color-scheme: dark;
+}
+
+/* Takvim ikonu: koyu arka planda görünür gri */
+.fis-takip-kok input[type="date"].fis-girdi::-webkit-calendar-picker-indicator,
+.fis-takip-kok input[type="time"].fis-girdi::-webkit-calendar-picker-indicator,
+.fis-takip-kok input[type="date"].fis-duzenle-input::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 1;
+  filter: invert(1) brightness(0.65);
+}
+
+.fis-takip-kok:not(.gece) input[type="date"].fis-girdi,
+.fis-takip-kok:not(.gece) input[type="time"].fis-girdi {
+  color-scheme: light;
+}
+
+.fis-takip-kok:not(.gece) input[type="date"].fis-girdi::-webkit-calendar-picker-indicator,
+.fis-takip-kok:not(.gece) input[type="time"].fis-girdi::-webkit-calendar-picker-indicator,
+.fis-takip-kok:not(.gece) input[type="date"].fis-duzenle-input::-webkit-calendar-picker-indicator {
+  filter: none;
+  opacity: 0.55;
 }
 
 .fis-girdi:-webkit-autofill,
@@ -278,13 +300,14 @@ input[type="time"].fis-girdi {
 }
 
 select.fis-girdi {
-  color-scheme: light;
+  color-scheme: dark;
   cursor: pointer;
+  appearance: auto;
 }
 
 select.fis-girdi option {
-  background-color: #ffffff;
-  color: #0f172a;
+  background-color: #0f172a;
+  color: #f8fafc;
 }
 
 .fis-filtre-cubugu {
@@ -380,6 +403,10 @@ select.fis-girdi option {
   font-size: 0.875rem;
   background: var(--fis-kart);
   color: var(--fis-metin);
+}
+
+.fis-takip-kok.gece input[type="date"].fis-duzenle-input {
+  color-scheme: dark;
 }
 
 /* Modal */

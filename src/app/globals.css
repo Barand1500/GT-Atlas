@@ -127,7 +127,7 @@ body::-webkit-scrollbar,
 
 .rehber-modal {
   width: 100%;
-  max-width: 32rem;
+  max-width: 34rem;
   border-radius: 1rem;
   border: 1px solid rgb(249 115 22 / 0.25);
   background: linear-gradient(180deg, rgb(20 28 45) 0%, rgb(11 18 32) 100%);
@@ -147,11 +147,18 @@ body::-webkit-scrollbar,
   border-bottom: 1px solid rgb(255 255 255 / 0.08);
 }
 
+.rehber-modal-baslik-satir {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.875rem;
+  min-width: 0;
+}
+
 .rehber-modal-ikon-kutu {
   display: flex;
   height: 2.5rem;
   width: 2.5rem;
-  shrink: 0;
+  flex-shrink: 0;
   align-items: center;
   justify-content: center;
   border-radius: 0.5rem;
@@ -161,8 +168,22 @@ body::-webkit-scrollbar,
   color: white;
 }
 
+.rehber-modal-baslik {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: white;
+}
+
+.rehber-modal-alt-baslik {
+  margin: 0.25rem 0 0;
+  font-size: 0.8125rem;
+  color: rgb(251 146 60);
+}
+
 .rehber-modal-kapat {
-  shrink: 0;
+  flex-shrink: 0;
   border-radius: 9999px;
   border: 1px solid rgb(255 255 255 / 0.12);
   background: rgb(255 255 255 / 0.05);
@@ -182,28 +203,78 @@ body::-webkit-scrollbar,
   padding: 1.25rem 1.5rem;
   display: flex;
   flex-direction: column;
-  gap: 1rem;
+  gap: 1.25rem;
 }
 
 .rehber-kart {
-  border-left: 3px solid rgb(249 115 22);
-  padding-left: 1rem;
+  padding: 0;
 }
 
 .rehber-kart-baslik {
-  margin-bottom: 0.5rem;
-  font-size: 0.875rem;
+  margin: 0 0 0.625rem;
+  font-size: 0.7rem;
   font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   color: rgb(251 146 60);
+}
+
+.rehber-liste {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.rehber-liste li {
+  position: relative;
+  padding-left: 0.875rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: rgb(203 213 225);
+}
+
+.rehber-liste li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 5px;
+  height: 5px;
+  border-radius: 9999px;
+  background: rgb(249 115 22);
+}
+
+.rehber-liste-kisayol li {
+  font-variant-numeric: tabular-nums;
+  color: rgb(226 232 240);
 }
 
 .rehber-ipucu {
   display: flex;
-  gap: 0.75rem;
+  flex-direction: column;
+  gap: 0.35rem;
   border-radius: 0.75rem;
-  border: 1px solid rgb(249 115 22 / 0.2);
+  border: 1px solid rgb(249 115 22 / 0.22);
   background: rgb(249 115 22 / 0.06);
   padding: 0.875rem 1rem;
+}
+
+.rehber-ipucu-etiket {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgb(253 186 116);
+}
+
+.rehber-ipucu p {
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  color: rgb(203 213 225);
 }
 
 .rehber-modal-alt {

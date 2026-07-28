@@ -44,10 +44,16 @@ export function HarcamalarSayfasi({ veri }: { veri: FisTakipVerisi }) {
       kayitlar = kayitlar.filter((h) => h.kategoriId === Number(kategoriFiltre));
     }
     kayitlar.sort((a, b) => {
-      if (siralama === "tarih-yeni") return b.tarih.localeCompare(a.tarih);
-      if (siralama === "tarih-eski") return a.tarih.localeCompare(b.tarih);
-      if (siralama === "tutar-yuksek") return b.tutar - a.tutar;
-      return a.tutar - b.tutar;
+      if (siralama === "tarih-yeni") {
+        return b.tarih.localeCompare(a.tarih) || b.id - a.id;
+      }
+      if (siralama === "tarih-eski") {
+        return a.tarih.localeCompare(b.tarih) || a.id - b.id;
+      }
+      if (siralama === "tutar-yuksek") {
+        return b.tutar - a.tutar || b.id - a.id;
+      }
+      return a.tutar - b.tutar || a.id - b.id;
     });
     return kayitlar;
   }, [veri.harcamalar, baslangic, bitis, kategoriFiltre, siralama]);

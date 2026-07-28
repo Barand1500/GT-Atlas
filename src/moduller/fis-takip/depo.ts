@@ -13,9 +13,18 @@ export async function fisVerisiKaydet(veri: FisTakipVerisi): Promise<void> {
 }
 
 export function yeniHarcamaId(veri: FisTakipVerisi): number {
-  const id = veri.sonrakiHarcamaId;
-  veri.sonrakiHarcamaId += 1;
+  const kullanilan = new Set(veri.harcamalar.map((h) => h.id));
+  let id = 1;
+  while (kullanilan.has(id)) id += 1;
+  const maxId = Math.max(id, ...veri.harcamalar.map((h) => h.id), 0);
+  veri.sonrakiHarcamaId = maxId + 1;
   return id;
+}
+
+/** Silme sonrası sonraki id sayacını mevcut kayıtlara göre günceller. */
+export function harcamaIdSayaciniGuncelle(veri: FisTakipVerisi): void {
+  const maxId = veri.harcamalar.reduce((m, h) => Math.max(m, h.id), 0);
+  veri.sonrakiHarcamaId = maxId + 1;
 }
 
 export function yeniKategoriId(veri: FisTakipVerisi): number {

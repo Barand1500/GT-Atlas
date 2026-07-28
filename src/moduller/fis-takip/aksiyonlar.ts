@@ -6,6 +6,7 @@ import {
   fisVerisiGetir,
   fisVerisiKaydet,
   harcamaEkle,
+  harcamaIdSayaciniGuncelle,
   kategoriEkle,
   yeniKullaniciId,
 } from "./depo";
@@ -74,6 +75,7 @@ export async function harcamaSilAction(id: number) {
   await modulYetkisiKontrol("fis-takip");
   const veri = await fisVerisiGetir();
   veri.harcamalar = veri.harcamalar.filter((h) => h.id !== id);
+  harcamaIdSayaciniGuncelle(veri);
   await fisVerisiKaydet(veri);
   yenile();
   return { basarili: true };
@@ -83,6 +85,7 @@ export async function harcamaTopluSilAction(ids: number[]) {
   await modulYetkisiKontrol("fis-takip");
   const veri = await fisVerisiGetir();
   veri.harcamalar = veri.harcamalar.filter((h) => !ids.includes(h.id));
+  harcamaIdSayaciniGuncelle(veri);
   await fisVerisiKaydet(veri);
   yenile();
   return { basarili: true };
