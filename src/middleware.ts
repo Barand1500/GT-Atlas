@@ -3,10 +3,11 @@ import type { NextRequest } from "next/server";
 import { parseSessionToken } from "@/lib/session-token";
 
 const PUBLIC_PATHS = ["/login"];
+const COOKIE_NAME = "gt-atlas-session";
 
 export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
-  const token = request.cookies.get("gt-atlas-session")?.value;
+  const token = request.cookies.get(COOKIE_NAME)?.value;
   const session = token ? await parseSessionToken(token) : null;
 
   const isPublic = PUBLIC_PATHS.some((path) => pathname.startsWith(path));
@@ -24,11 +25,11 @@ export async function middleware(request: NextRequest) {
   if (!session && !isPublic) {
     const loginUrl = new URL("/login", request.url);
     loginUrl.searchParams.set("from", pathname);
-    return NextResponse.redirect(loginUrl);
-  }
-
-  if (session && pathname === "/login") {
-    return NextResponse.redirect(new URL("/dashboard", request.url));
+    const response = NextResponse.redirect(loginUrl);
+    if (token) {
+      response.cookies.delete(COOKIE_NAME);
+    }
+    return response;
   }
 
   if (pathname.startsWith("/admin") && session?.role !== "admin") {
@@ -39,5 +40,7 @@ export async function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/((?!_next/static|_next/image|favicon.ico|.*\\.svg$).*)"],
+  matcher: [
+    "/((?!_next/static|_next/image|favicon.ico|sw.js|models/|login-hero.*|.*\\.(?:svg|png|jpg|jpeg|gif|webp|ico|woff2?|glb)$).*)",
+  ],
 };

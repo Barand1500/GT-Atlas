@@ -2,11 +2,10 @@ import { redirect } from "next/navigation";
 import { AdminPanel } from "@/components/AdminPanel";
 import { BackButton } from "@/components/BackButton";
 import { getAdminData } from "@/app/actions";
+import { loginSayfasinaYonlendir } from "@/lib/auth-yonlendir";
 
 export default async function AdminPage() {
-  const data = await getAdminData().catch(() => {
-    redirect("/dashboard");
-  });
+  const data = await getAdminData().catch(() => loginSayfasinaYonlendir());
 
   return (
     <div className="min-h-full bg-[radial-gradient(ellipse_at_top,_#1e3a5f_0%,_#0b1220_50%,_#070b14_100%)]">

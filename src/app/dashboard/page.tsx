@@ -3,11 +3,12 @@ import { AppTile } from "@/components/AppTile";
 import { PanelHeader } from "@/components/PanelHeader";
 import { getVisibleApps } from "@/lib/apps";
 import { getDashboardUser } from "@/app/actions";
+import { loginSayfasinaYonlendir } from "@/lib/auth-yonlendir";
 
 export default async function DashboardPage() {
-  const { session, user } = await getDashboardUser().catch(() => {
-    redirect("/login");
-  });
+  const { session, user } = await getDashboardUser().catch(() =>
+    loginSayfasinaYonlendir(),
+  );
 
   const apps = getVisibleApps(user.role, user.allowedAppIds);
 
